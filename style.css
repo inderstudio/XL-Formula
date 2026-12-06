@@ -30,9 +30,10 @@ body {
   line-height: 1.5;
   color: var(--text);
   background-color: var(--bg);
-  background-image: radial-gradient(circle, rgba(215, 249, 6, 0.15) 1px, transparent 1.2px);
-  background-size: 40px 40px;
-  background-position: center;
+  background-image: radial-gradient(circle, rgba(215, 249, 6, 0.13) 1px, transparent 1.2px);
+  background-size: 28px 28px;
+  background-position: 0 0;
+  background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -538,3 +539,7 @@ body {
   }
 
 }
+
+.github-star { display: flex; align-items: center; gap: .4rem; width: fit-content; margin: .6rem auto 0; color: #b4b4bb; font: 400 .82rem/1.6 "JetBrains Mono", monospace; text-decoration: none; }
+.github-star > svg { display: block; width: 1.4rem; height: 1.4rem; flex: none; transform: translateY(-2px); }
+.github-star:hover, .github-star:focus-visible { color: #D7F906; }
